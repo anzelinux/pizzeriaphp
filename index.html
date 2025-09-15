@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+       <title>Crea la tua pizza</title>
+</head>
+<body>
+
+<h1>Crea la tua pizza Tre ingredienti</h1>
+<p>Questa pagina web ti permette di creare autonomamente la tua pizza... sei tu il pizzaChef!!</p>
+
+<form action="creapizza.php" method="post">
+
+    <p>Inserisci il tuo nome:<br/>
+        <input type="text" name="nome" required>
+    </p>
+
+    <p>Inserisci il tuo cognome:<br/>
+        <input type="text" name="cognome" required>
+    </p>
+
+    <p>Inserisci la data di oggi:<br/>
+        <input type="date" name="data" required>
+    </p>
+
+    <h3>Seleziona la tua base pizza:</h3>
+    <input type="radio" name="base" value="4" required> Base con grano duro - €4<br>
+    <input type="radio" name="base" value="5"> Integrale - €5<br>
+    <input type="radio" name="base" value="7"> Senza Glutine - €7<br>
+
+    <h3>Gruppo 1: Formaggi</h3>
+    <input type="radio" name="formaggio" value="0"> Mozzarella (gratis)<br>
+    <input type="radio" name="formaggio" value="1"> Casizolu - €1<br>
+    <input type="radio" name="formaggio" value="2"> Gorgonzola - € 2<br>
+
+    <h3>Gruppo 2: Proteine</h3>
+    <input type="radio" name="proteina" value="2"> Prosciutto crudo - € 2<br>
+    <input type="radio" name="proteina" value="5"> Purpuza - 5 €<br>
+    <input type="radio" name="proteina" value="6"> Gamberoni - € 6<br>
+
+    <h3>Gruppo 3: Verdure & Extra</h3>
+    <input type="radio" name="extra" value="1"> Capperi - €1<br>
+    <input type="radio" name="extra" value="4"> Funghi - € 4<br>
+    <input type="radio" name="extra" value="8"> Ananas - € 8<br>
+    <p>Se hai un codice sconto inseriscilo qui! Avrai 3 euro di sconto 
+    e una bibita in omaggio!!!</p>
+     
+    <input type="text" name="sconto">
+    <br>
+    <input type="submit" value="Aggiungi al carrello">
+    <input type="reset" value="Ricompila tutto">
+
+</form>
+
+</body>
+</html>
