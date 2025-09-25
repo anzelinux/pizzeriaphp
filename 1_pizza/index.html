@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <title>
+            Crea la tua pizza!
+        </title>
+    </head>
+
+    <body>
+        
+        <p>Crea la tua pizza secondo i tuoi gusti!</p>
+
+        <form action="pizza.php" method="get">
+
+            <h3>Base pizza</h3>
+
+            <input type="radio" name="base" value="4"> Normale - €4<br>
+            <input type="radio" name="base" value="5"> Integrale - €5<br>
+            <input type="radio" name="base" value="7"> Senza Glutine - €7<br>
+
+            <h3>Ingredienti:</h3>
+
+                <input type="radio" name="Ingredienti" value="0"> pancetta - €2<br>
+                <input type="radio" name="Ingredienti" value="1">gamberoni - €4<br>
+                <input type="radio" name="Ingredienti" value="2"> ceci - € 2<br>
+                <input type="radio" name="Ingredienti" value="2"> ananas - € 2<br>
+                <input type="radio" name="Ingredienti" value="2"> ceci - € 1<br>
+                <input type="radio" name="Ingredienti" value="2"> melanzane - € 2<br>
+                
+                <h3>Extra:</h3>
+                <select name="extra">
+                    <option value="0">Nessuno - 0€</option>
+                    <option value="1">Olive - 1€</option>
+                    <option value="1.5">Funghi - 1.5€</option>
+                    <option value="2">Prosciutto - 2€</option>
+                </select>
+
+                <h3>Codice Sconto:</h3>
+
+                 <input type="text" name="codice_sconto">
+    
+
+                 <input type="submit" name="CALCOLA" value="Calcola Prezzo">
+    
+    
+
+        </form>
+    </body>
+</html>
